@@ -1,0 +1,6 @@
+[input]
+elf_path = "local/nushi64.elf"
+symbols_file_path = "config/symbols.txt"
+
+[output]
+output_func_path = "recomp_out/funcs"

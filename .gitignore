@@ -1,0 +1,20 @@
+# Arquivos proprietarios e locais (ROMs, ELFs, assets extraidos)
+local/
+*.z64
+*.n64
+*.v64
+*.elf
+*.bin
+*.rom
+
+# Saidas geradas pela recompilacao ou build local
+recomp_out/
+build/
+*.obj
+*.o
+*.exe
+*.dll
+
+# Temporarios
+Thumbs.db
+*.log
