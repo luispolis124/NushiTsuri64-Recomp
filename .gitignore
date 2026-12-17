@@ -6,15 +6,46 @@ local/
 *.elf
 *.bin
 *.rom
+*.sav
+*.eep
+*.sra
+*.fla
 
 # Saidas geradas pela recompilacao ou build local
 recomp_out/
 build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
 *.obj
 *.o
+*.a
+*.lib
+*.so
+*.dylib
 *.exe
 *.dll
+*.pdb
 
-# Temporarios
+# Projetos e caches de engenharia reversa (Ghidra, etc.)
+*.gpr
+*.rep/
+*.db
+
+# Python / scripts auxiliares
+__pycache__/
+*.pyc
+.venv/
+
+# IDEs e editores
+.vscode/
+.vs/
+*.swp
+*.swo
+
+# Temporarios do sistema
 Thumbs.db
+Desktop.ini
+.DS_Store
 *.log
