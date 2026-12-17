@@ -27,7 +27,7 @@ To build this project, you must provide your own legally obtained copy of the ga
 > **Note on `.n64` vs `.z64`:** Make sure your ROM file is in **big-endian** byte order (the native N64 format). While some `.n64` dumps are already big-endian, others use little-endian byte ordering—if your SHA-1 hash doesn't match, convert it to `.z64` (big-endian) first.
 
 > **How to verify your ROM's SHA-1 hash:**
-> * **Linux / macOS:** Run `sha1sum nushitsuri64.z64` (or `sha1sum nushitsuri64.n64` / `shasum -a 1 <arquivo>`) in your terminal.
+> * **Linux / macOS:** Run `sha1sum nushitsuri64.z64` (or `sha1sum nushitsuri64.n64` / `shasum -a 1 <file>`) in your terminal.
 > * **Windows (PowerShell):** Run `Get-FileHash nushitsuri64.z64 -Algorithm SHA1` (or replace with `nushitsuri64.n64`).
 
 ---
@@ -47,7 +47,7 @@ Make sure you have the following tools installed on your system:
 
 1. **Clone the repository:**
    ```bash
-   git clone --recursive [https://github.com/](https://github.com/)<SEU-USUARIO>/NushiTsuri64-Recomp.git
+   git clone --recursive [https://github.com/luispolis124/NushiTsuri64-Recomp.git](https://github.com/luispolis124/NushiTsuri64-Recomp.git)
    cd NushiTsuri64-Recomp
 
  * Place your ROM:
