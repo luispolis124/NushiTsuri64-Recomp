@@ -53,8 +53,8 @@ Make sure you have the following tools installed on your system:
  * Place your ROM:
    Copy your legally obtained ROM (.z64 or .n64) to the root of the repository (or the designated folder) and ensure it matches the expected filename and SHA-1 hash listed above.
  * Run the recompilation tool:
-   Use N64Recomp with the repository's configuration file (.toml) to generate the recompiled C source files:
-   ./N64Recomp <nome-do-arquivo-de-config>.toml
+   Use N64Recomp with nushi64.toml to generate the recompiled C source files:
+   ./N64Recomp nushi64.toml
 
  * Configure and compile with CMake:
    cmake -B build -DCMAKE_BUILD_TYPE=Release
@@ -64,7 +64,7 @@ cmake --build build --parallel
    The compiled binary will be located inside the build/ directory.
 Project Structure
  * syms/ — Symbol maps and function annotations for the game binary.
- * *.toml — Configuration files for N64Recomp.
+ * nushi64.toml — Configuration file for N64Recomp.
  * scripts/ — Helper build scripts and tooling.
 Legal / Copyright Notice
 This repository contains only original configuration files, symbol maps, and build scripts. No proprietary game assets, ROMs, or copyrighted binaries are included or distributed. You must provide your own legally obtained copy of the game locally.
