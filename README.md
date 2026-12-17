@@ -22,7 +22,7 @@ To build this project, you must provide your own legally obtained copy of the ga
 
 | Region | Format | File Name (Expected) | SHA-1 Hash |
 | :--- | :--- | :--- | :--- |
-| Japan (NTSC-J) | `.z64` / `.n64` (Big-Endian) | `nushitsuri64.z64` or `nushitsuri64.n64` | `INSERIR_HASH_SHA1_DA_ROM_AQUI` |
+| Japan (NTSC-J) | `.z64` / `.n64` (Big-Endian) | `nushitsuri64.z64` or `nushitsuri64.n64` | `0c6561db721d440c1e29fabb79a53b0422ac1903` |
 
 > **Note on `.n64` vs `.z64`:** Make sure your ROM file is in **big-endian** byte order (the native N64 format). While some `.n64` dumps are already big-endian, others use little-endian byte ordering—if your SHA-1 hash doesn't match, convert it to `.z64` (big-endian) first.
 
